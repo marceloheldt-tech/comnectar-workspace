@@ -6,23 +6,24 @@ Disparo: 1ª semana de dezembro. Objetivo: antecipar a compra de Natal, Ano Novo
 
 ---
 
-## Versão 1 · Prazo e estoque (a principal)
+## Versão 1 · Prazo e estoque (a principal, revisada)
 
 Oi, [NOME]! Tudo bem?
 
-Dezembro chegou e com ele vem a ceia de Natal, a virada e as férias. Todo ano é a mesma coisa: quem deixa os vinhos pra última semana encontra o rótulo preferido esgotado e a transportadora lotada.
+Dezembro chegou, e com ele a ceia de Natal, a virada e as férias. Todo ano acontece a mesma coisa: quem deixa os vinhos pra última semana encontra o rótulo preferido esgotado e as entregas atrasadas.
 
-Por isso a gente tá avisando agora. Vários importados que temos aqui estão com poucas garrafas, e a reposição das importadoras só volta em janeiro.
+Por isso estamos avisando com antecedência. Vários importados estão com poucas garrafas, e as importadoras só voltam a repor em janeiro.
 
-Pedidos feitos até *dia 15/12* chegam com folga antes do Natal. E pra quem já quer resolver tudo de uma vez:
+Pedidos feitos até *15/12* chegam com folga antes do Natal. E comprando agora você ainda tem:
 
 *10% de desconto no Pix*
 *Frete grátis acima de R$ 1.000*
-*Cashback* pra usar na próxima compra
+*3% de cashback* pra usar na próxima compra
 
-Se quiser, me fala o que vai ter na mesa (peru, bacalhau, churrasco, frutos do mar) e quantas pessoas, que eu monto a seleção pra você.
+Separamos uma seleção pras festas, com espumantes pra virada, tintos pra ceia e brancos e rosés pros dias de calor:
+https://www.comnectar.com.br/collections/[HANDLE]?utm_source=whatsapp&utm_medium=disparo&utm_campaign=festas-dez26
 
-[LINK]
+Se preferir, me conta o cardápio e quantas pessoas vão estar na mesa, que eu monto a seleção pra você.
 
 ---
 
