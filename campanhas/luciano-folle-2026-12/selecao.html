@@ -8,21 +8,24 @@
   @page { size: A4; margin: 0; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: 'Rubik', sans-serif; color: #000; background: #FFF; }
-  .pagina { width: 210mm; height: 297mm; padding: 16mm 18mm; position: relative; page-break-after: always; overflow: hidden; }
+  .pagina { width: 210mm; height: 297mm; padding: 14mm 18mm; position: relative; page-break-after: always; overflow: hidden; }
   .pagina:last-child { page-break-after: auto; }
   .serif { font-family: 'Geotipe', 'Palatino Linotype', Georgia, serif; font-weight: 400; }
 
-  .cabecalho { display: flex; justify-content: space-between; align-items: center; margin-bottom: 9mm; }
+  .cabecalho { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8mm; }
   .logo { width: 130px; height: 31px; overflow: hidden; position: relative; }
   .logo img { position: absolute; width: 230.3px; left: -50.2px; top: -49.3px; }
-  .cabecalho .ref { text-align: right; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #991356; font-weight: 500; }
+  .cabecalho .ref { font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #991356; font-weight: 500; }
 
   .kicker { font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: #991356; font-weight: 500; margin-bottom: 3mm; }
-  h1 { font-size: 36px; line-height: 1.1; margin-bottom: 4mm; }
-  h2 { font-size: 22px; line-height: 1.2; margin-bottom: 1mm; }
-  .intro { font-size: 14px; line-height: 1.6; max-width: 174mm; margin-bottom: 7mm; }
+  h1 { font-size: 34px; line-height: 1.1; margin-bottom: 3mm; }
+  .intro { font-size: 13.5px; line-height: 1.55; margin-bottom: 6mm; }
 
-  .destaque { display: flex; justify-content: space-between; align-items: center; background: #000; color: #FFF; border-radius: 10px; padding: 5mm 6mm; margin-bottom: 7mm; }
+  .destaque { display: flex; align-items: center; gap: 6mm; background: #000; color: #FFF; border-radius: 10px; padding: 4mm 6mm; margin-bottom: 7mm; }
+  .destaque.vinho { background: #991356; margin-top: -3mm; }
+  .destaque .garrafa { background: #FFF; border-radius: 8px; width: 22mm; height: 34mm; display: flex; align-items: center; justify-content: center; flex: none; }
+  .destaque .garrafa img { height: 30mm; }
+  .destaque .txt { flex: 1; }
   .destaque .r { font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; opacity: .8; margin-bottom: 1.5mm; }
   .destaque .nome { font-size: 23px; }
   .destaque .orig { font-size: 12px; opacity: .8; margin-top: 1mm; }
@@ -32,42 +35,39 @@
   .destaque .pix { font-size: 26px; font-weight: 500; }
   .destaque .pix small { font-size: 12px; font-weight: 400; opacity: .8; margin-right: 1.5mm; }
 
-  .secao { margin-bottom: 8mm; }
-  .secao .sub { font-size: 11px; color: rgba(0,0,0,0.6); margin-bottom: 1mm; }
+  .secao { margin-bottom: 6mm; }
+  .grade { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4mm; }
+  .card { border: 1px solid rgba(0,0,0,0.1); border-radius: 10px; padding: 3mm 3mm 3.5mm; display: flex; flex-direction: column; }
+  .foto { height: 36mm; display: flex; align-items: center; justify-content: center; position: relative; margin-bottom: 2.5mm; }
+  .foto img { max-height: 36mm; max-width: 100%; }
+  .tag { position: absolute; top: 0; left: 0; font-size: 8.5px; letter-spacing: 1px; text-transform: uppercase; color: #FFF; background: #991356; border-radius: 3px; padding: .6mm 1.5mm; }
+  .card .nome { font-size: 12.5px; line-height: 1.25; font-weight: 500; }
+  .card .prod { font-size: 11.5px; margin-top: .5mm; }
+  .card .orig { font-size: 10px; color: rgba(0,0,0,0.55); margin-top: .8mm; line-height: 1.3; }
+  .card .selo { font-size: 9.5px; color: #991356; margin-top: 1mm; font-weight: 500; }
+  .card .precos { margin-top: auto; padding-top: 2.5mm; border-top: 1px solid rgba(0,0,0,0.08); }
+  .card .precos s { display: block; font-size: 10.5px; color: rgba(0,0,0,0.4); }
+  .card .cartao { font-size: 12.5px; margin-top: .5mm; }
+  .card .pix { font-size: 15px; font-weight: 500; color: #991356; margin-top: .5mm; }
+  .card small { font-size: 9.5px; font-weight: 400; color: rgba(0,0,0,0.5); }
 
-  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
-  th { text-align: left; font-weight: 500; font-size: 10.5px; letter-spacing: 1px; text-transform: uppercase; padding: 2.5mm 0 1.5mm; color: #991356; border-bottom: 1px solid #000; }
-  td { padding: 1.8mm 0; border-bottom: 1px solid rgba(0,0,0,0.08); vertical-align: middle; }
-  td.n, th.n { text-align: right; white-space: nowrap; }
-  th.n { padding-left: 6mm; }
-  td .orig { display: block; font-size: 11px; color: rgba(0,0,0,0.55); margin-top: .5mm; }
-  td s { color: rgba(0,0,0,0.4); font-size: 11.5px; margin-right: 2mm; }
-  td.pix { font-weight: 500; color: #991356; }
-  .tag { display: inline-block; font-size: 9.5px; letter-spacing: 1px; text-transform: uppercase; color: #FFF; background: #991356; border-radius: 3px; padding: .5mm 1.5mm; margin-left: 2mm; vertical-align: 1px; }
-
-  .info { display: flex; gap: 4mm; margin-top: 2mm; }
-  .info > div { flex: 1; border: 1px solid rgba(0,0,0,0.12); border-radius: 10px; padding: 4mm; }
-  .info h3 { font-size: 13px; font-weight: 500; color: #991356; margin-bottom: 1mm; }
-  .info p { font-size: 12px; line-height: 1.55; }
-
-  .rodape { line-height: 1.5; position: absolute; bottom: 11mm; left: 18mm; right: 18mm; display: flex; justify-content: space-between; align-items: center; font-size: 10.5px; border-top: 1px solid rgba(0,0,0,0.1); padding-top: 3mm; }
+  .rodape { line-height: 1.5; position: absolute; bottom: 10mm; left: 18mm; right: 18mm; display: flex; justify-content: space-between; align-items: center; font-size: 10.5px; border-top: 1px solid rgba(0,0,0,0.1); padding-top: 3mm; }
 </style>
 </head>
 <body>
-
-<!-- PÁGINA 1 -->
 <div class="pagina">
   <div class="cabecalho">
     <div class="logo"><img src="../../dados/comnectar-transparente.png" alt="comnéctar"></div>
     <div class="ref">Seleção para Luciano Folle</div>
   </div>
-
+  
   <div class="kicker">Dezembro de 2026</div>
   <h1 class="serif">Tintos leves, espumantes e champanhe</h1>
-  <p class="intro">Luciano, separamos aqui o que temos de melhor no perfil que você comentou: tintos mais leves e frescos, os espumantes da Cave Geisse e um champanhe para as festas. Incluímos também o Barolo da Fontanafredda, que você pediu. Os preços em destaque já estão com a promoção do site, e no Pix tem mais 10% de desconto.</p>
+  <p class="intro">Luciano, separamos aqui o que temos de melhor no perfil que você comentou: tintos mais leves e frescos, os espumantes da Cave Geisse e um champanhe para as festas. Incluímos também o Barolo da Fontanafredda, que você pediu. Os preços já estão com a promoção do site, e no Pix tem mais 10% de desconto.</p>
 
   <div class="destaque">
-    <div>
+    <div class="garrafa"><img src="imagens/barolo-fontanafredda.jpg" alt="Barolo Fontanafredda"></div>
+    <div class="txt">
       <div class="r">O Barolo que você pediu</div>
       <div class="nome serif">Barolo 2021, Fontanafredda</div>
       <div class="orig">Itália, Piemonte (Barolo)</div>
@@ -79,71 +79,253 @@
     </div>
   </div>
 
-  <div class="secao">
-    <div class="kicker">Tintos leves em promoção</div>
-    <table>
-      <tr><th>Vinho</th><th class="n">Cartão</th><th class="n">Pix</th></tr>
-      <tr><td>Langhe Nebbiolo 2021, Fontanafredda<span class="orig">Itália, Piemonte (Langhe)</span></td><td class="n"><s>R$ 279,00</s>R$ 237,00</td><td class="n pix">R$ 210,00</td></tr>
-      <tr><td>Langhe Nebbiolo 2023, Castello di Verduno<span class="orig">Itália, Piemonte (Langhe)</span></td><td class="n"><s>R$ 289,00</s>R$ 246,00</td><td class="n pix">R$ 220,00</td></tr>
-      <tr><td>Langhe Nebbiolo 2024, Mario Costa<span class="orig">Itália, Piemonte (Langhe)</span></td><td class="n"><s>R$ 299,00</s>R$ 269,00</td><td class="n pix">R$ 240,00</td></tr>
-      <tr><td>Origines Pinot Noir 2023, Albert Bichot<span class="orig">França, Borgonha</span></td><td class="n"><s>R$ 349,00</s>R$ 279,00</td><td class="n pix">R$ 250,00</td></tr>
-      <tr><td>Barbera d'Asti Battaglione 2019, Ratti<span class="orig">Itália, Piemonte (Asti)</span></td><td class="n"><s>R$ 359,00</s>R$ 289,00</td><td class="n pix">R$ 260,00</td></tr>
-      <tr><td>Pinot Nero 2021, Franz Haas<span class="orig">Itália, Alto Adige</span></td><td class="n"><s>R$ 429,00</s>R$ 309,00</td><td class="n pix">R$ 275,00</td></tr>
-      <tr><td>Barbera d'Alba 2024, Massolino<span class="orig">Itália, Piemonte (Alba)</span></td><td class="n"><s>R$ 459,00</s>R$ 399,00</td><td class="n pix">R$ 355,00</td></tr>
-      <tr><td>Sul Vulcano Etna Rosso 2021, Donnafugata<span class="orig">Itália, Sicília (Etna)</span></td><td class="n"><s>R$ 459,00</s>R$ 399,00</td><td class="n pix">R$ 355,00</td></tr>
-      <tr><td>Etna Rosso 2022, Terre Nere<span class="orig">Itália, Sicília (Etna)</span></td><td class="n"><s>R$ 579,00</s>R$ 499,00</td><td class="n pix">R$ 445,00</td></tr>
-      <tr><td>Petit Clos Pinot Noir 2023, Garzón<span class="orig">Uruguai, Maldonado</span></td><td class="n"><s>R$ 599,00</s>R$ 519,00</td><td class="n pix">R$ 465,00</td></tr>
-      <tr><td>Pommard 2022, Albert Bichot<span class="orig">França, Borgonha (Côte de Beaune)</span></td><td class="n"><s>R$ 899,00</s>R$ 719,00</td><td class="n pix">R$ 645,00</td></tr>
-    </table>
+  <div class="destaque vinho">
+    <div class="garrafa"><img src="imagens/taittinger.jpg" alt="Taittinger Réserve Brut"></div>
+    <div class="txt">
+      <div class="r">Champanhe para as festas</div>
+      <div class="nome serif">Taittinger Réserve Brut</div>
+      <div class="orig">França, Champagne</div>
+    </div>
+    <div class="precos">
+      <div class="ant">R$ 699,00</div>
+      <div class="cartao">R$ 599,00 no cartão</div>
+      <div class="pix"><small>no Pix</small>R$ 535,00</div>
+    </div>
   </div>
 
-  <div class="rodape"><span>comnéctar · vinhos com curadoria</span><span>1 / 2</span></div>
-</div>
+  <div class="secao">
+    <div class="kicker">Tintos leves em promoção</div>
+    <div class="grade"><div class="card">
+      <div class="foto"><span class="tag">Promoção</span><img src="imagens/ln-fontanafredda.jpg" alt="Langhe Nebbiolo 2021"></div>
+      <div class="nome">Langhe Nebbiolo 2021</div>
+      <div class="prod">Fontanafredda</div>
+      <div class="orig">Itália, Piemonte (Langhe)</div>
+      
+      <div class="precos"><s>R$ 279,00</s><div class="cartao">R$ 237,00 <small>cartão</small></div><div class="pix">R$ 210,00 <small>Pix</small></div></div>
+    </div>
+<div class="card">
+      <div class="foto"><span class="tag">Promoção</span><img src="imagens/ln-verduno.jpg" alt="Langhe Nebbiolo 2023"></div>
+      <div class="nome">Langhe Nebbiolo 2023</div>
+      <div class="prod">Castello di Verduno</div>
+      <div class="orig">Itália, Piemonte (Langhe)</div>
+      
+      <div class="precos"><s>R$ 289,00</s><div class="cartao">R$ 246,00 <small>cartão</small></div><div class="pix">R$ 220,00 <small>Pix</small></div></div>
+    </div>
+<div class="card">
+      <div class="foto"><span class="tag">Promoção</span><img src="imagens/ln-mario-costa.jpg" alt="Langhe Nebbiolo 2024"></div>
+      <div class="nome">Langhe Nebbiolo 2024</div>
+      <div class="prod">Mario Costa</div>
+      <div class="orig">Itália, Piemonte (Langhe)</div>
+      
+      <div class="precos"><s>R$ 299,00</s><div class="cartao">R$ 269,00 <small>cartão</small></div><div class="pix">R$ 240,00 <small>Pix</small></div></div>
+    </div>
+<div class="card">
+      <div class="foto"><span class="tag">Promoção</span><img src="imagens/origines-bichot.jpg" alt="Origines Pinot Noir 2023"></div>
+      <div class="nome">Origines Pinot Noir 2023</div>
+      <div class="prod">Albert Bichot</div>
+      <div class="orig">França, Borgonha</div>
+      
+      <div class="precos"><s>R$ 349,00</s><div class="cartao">R$ 279,00 <small>cartão</small></div><div class="pix">R$ 250,00 <small>Pix</small></div></div>
+    </div></div>
+  </div>
 
-<!-- PÁGINA 2 -->
+  <div class="rodape"><span>comnéctar · vinhos com curadoria</span><span>1 / 4</span></div>
+</div>
 <div class="pagina">
   <div class="cabecalho">
     <div class="logo"><img src="../../dados/comnectar-transparente.png" alt="comnéctar"></div>
     <div class="ref">Seleção para Luciano Folle</div>
   </div>
+  
+  <div class="secao">
+    <div class="kicker">Tintos leves em promoção</div>
+    <div class="grade"><div class="card">
+      <div class="foto"><span class="tag">Promoção</span><img src="imagens/battaglione-2019.jpg" alt="Barbera d'Asti Battaglione 2019"></div>
+      <div class="nome">Barbera d'Asti Battaglione 2019</div>
+      <div class="prod">Ratti</div>
+      <div class="orig">Itália, Piemonte (Asti)</div>
+      
+      <div class="precos"><s>R$ 359,00</s><div class="cartao">R$ 289,00 <small>cartão</small></div><div class="pix">R$ 260,00 <small>Pix</small></div></div>
+    </div>
+<div class="card">
+      <div class="foto"><span class="tag">Promoção</span><img src="imagens/franz-haas.jpg" alt="Pinot Nero 2021"></div>
+      <div class="nome">Pinot Nero 2021</div>
+      <div class="prod">Franz Haas</div>
+      <div class="orig">Itália, Alto Adige</div>
+      <div class="selo">92 pts James Suckling</div>
+      <div class="precos"><s>R$ 429,00</s><div class="cartao">R$ 309,00 <small>cartão</small></div><div class="pix">R$ 275,00 <small>Pix</small></div></div>
+    </div>
+<div class="card">
+      <div class="foto"><span class="tag">Promoção</span><img src="imagens/barbera-massolino.jpg" alt="Barbera d'Alba 2024"></div>
+      <div class="nome">Barbera d'Alba 2024</div>
+      <div class="prod">Massolino</div>
+      <div class="orig">Itália, Piemonte (Alba)</div>
+      
+      <div class="precos"><s>R$ 459,00</s><div class="cartao">R$ 399,00 <small>cartão</small></div><div class="pix">R$ 355,00 <small>Pix</small></div></div>
+    </div>
+<div class="card">
+      <div class="foto"><span class="tag">Promoção</span><img src="imagens/sul-vulcano.jpg" alt="Sul Vulcano Etna Rosso 2021"></div>
+      <div class="nome">Sul Vulcano Etna Rosso 2021</div>
+      <div class="prod">Donnafugata</div>
+      <div class="orig">Itália, Sicília (Etna)</div>
+      <div class="selo">93 pts Adega</div>
+      <div class="precos"><s>R$ 459,00</s><div class="cartao">R$ 399,00 <small>cartão</small></div><div class="pix">R$ 355,00 <small>Pix</small></div></div>
+    </div>
+<div class="card">
+      <div class="foto"><span class="tag">Promoção</span><img src="imagens/terre-nere.jpg" alt="Etna Rosso 2022"></div>
+      <div class="nome">Etna Rosso 2022</div>
+      <div class="prod">Tenuta delle Terre Nere</div>
+      <div class="orig">Itália, Sicília (Etna)</div>
+      
+      <div class="precos"><s>R$ 579,00</s><div class="cartao">R$ 499,00 <small>cartão</small></div><div class="pix">R$ 445,00 <small>Pix</small></div></div>
+    </div>
+<div class="card">
+      <div class="foto"><span class="tag">Promoção</span><img src="imagens/petit-clos-pn.jpg" alt="Petit Clos Pinot Noir 2023"></div>
+      <div class="nome">Petit Clos Pinot Noir 2023</div>
+      <div class="prod">Bodega Garzón</div>
+      <div class="orig">Uruguai, Maldonado</div>
+      
+      <div class="precos"><s>R$ 599,00</s><div class="cartao">R$ 519,00 <small>cartão</small></div><div class="pix">R$ 465,00 <small>Pix</small></div></div>
+    </div>
+<div class="card">
+      <div class="foto"><span class="tag">Promoção</span><img src="imagens/pommard.jpg" alt="Pommard 2022"></div>
+      <div class="nome">Pommard 2022</div>
+      <div class="prod">Albert Bichot</div>
+      <div class="orig">França, Borgonha (Côte de Beaune)</div>
+      
+      <div class="precos"><s>R$ 899,00</s><div class="cartao">R$ 719,00 <small>cartão</small></div><div class="pix">R$ 645,00 <small>Pix</small></div></div>
+    </div></div>
+  </div>
 
+  <div class="rodape"><span>comnéctar · vinhos com curadoria</span><span>2 / 4</span></div>
+</div>
+<div class="pagina">
+  <div class="cabecalho">
+    <div class="logo"><img src="../../dados/comnectar-transparente.png" alt="comnéctar"></div>
+    <div class="ref">Seleção para Luciano Folle</div>
+  </div>
+  
   <div class="secao">
     <div class="kicker">Outros tintos leves</div>
-    <table>
-      <tr><th>Vinho</th><th class="n">Cartão</th><th class="n">Pix</th></tr>
-      <tr><td>Pinot Noir 2024, Robert Mondavi<span class="orig">EUA, Califórnia</span></td><td class="n">R$ 229,00</td><td class="n pix">R$ 205,00</td></tr>
-      <tr><td>Dogliani San Luigi 2023, Chionetti<span class="orig">Itália, Piemonte (Dogliani)</span></td><td class="n">R$ 249,00</td><td class="n pix">R$ 220,00</td></tr>
-      <tr><td>Beaujolais Villages 2024, Louis Jadot<span class="orig">França, Beaujolais</span></td><td class="n">R$ 259,00</td><td class="n pix">R$ 230,00</td></tr>
-      <tr><td>Dolcetto d'Alba Campot 2023, Castello di Verduno<span class="orig">Itália, Piemonte (Alba)</span></td><td class="n">R$ 269,00</td><td class="n pix">R$ 240,00</td></tr>
-      <tr><td>Capisme-e Langhe Nebbiolo 2023, Domenico Clerico<span class="orig">Itália, Piemonte (Langhe)</span></td><td class="n">R$ 319,00</td><td class="n pix">R$ 285,00</td></tr>
-      <tr><td>Beaune 2023, Albert Bichot<span class="orig">França, Borgonha (Côte de Beaune)</span></td><td class="n">R$ 369,00</td><td class="n pix">R$ 330,00</td></tr>
-    </table>
+    <div class="grade"><div class="card">
+      <div class="foto"><img src="imagens/mondavi-pn.jpg" alt="Pinot Noir 2024"></div>
+      <div class="nome">Pinot Noir 2024</div>
+      <div class="prod">Robert Mondavi</div>
+      <div class="orig">EUA, Califórnia</div>
+      
+      <div class="precos"><div class="cartao">R$ 229,00 <small>cartão</small></div><div class="pix">R$ 205,00 <small>Pix</small></div></div>
+    </div>
+<div class="card">
+      <div class="foto"><img src="imagens/chionetti.jpg" alt="Dogliani San Luigi 2023"></div>
+      <div class="nome">Dogliani San Luigi 2023</div>
+      <div class="prod">Chionetti</div>
+      <div class="orig">Itália, Piemonte (Dogliani)</div>
+      
+      <div class="precos"><div class="cartao">R$ 249,00 <small>cartão</small></div><div class="pix">R$ 220,00 <small>Pix</small></div></div>
+    </div>
+<div class="card">
+      <div class="foto"><img src="imagens/beaujolais.jpg" alt="Beaujolais Villages 2024"></div>
+      <div class="nome">Beaujolais Villages 2024</div>
+      <div class="prod">Louis Jadot</div>
+      <div class="orig">França, Beaujolais</div>
+      
+      <div class="precos"><div class="cartao">R$ 259,00 <small>cartão</small></div><div class="pix">R$ 230,00 <small>Pix</small></div></div>
+    </div>
+<div class="card">
+      <div class="foto"><img src="imagens/campot.jpg" alt="Dolcetto d'Alba Campot 2023"></div>
+      <div class="nome">Dolcetto d'Alba Campot 2023</div>
+      <div class="prod">Castello di Verduno</div>
+      <div class="orig">Itália, Piemonte (Alba)</div>
+      
+      <div class="precos"><div class="cartao">R$ 269,00 <small>cartão</small></div><div class="pix">R$ 240,00 <small>Pix</small></div></div>
+    </div>
+<div class="card">
+      <div class="foto"><img src="imagens/clerico.jpg" alt="Capisme-e Langhe Nebbiolo 2023"></div>
+      <div class="nome">Capisme-e Langhe Nebbiolo 2023</div>
+      <div class="prod">Domenico Clerico</div>
+      <div class="orig">Itália, Piemonte (Langhe)</div>
+      <div class="selo">92 pts Robert Parker</div>
+      <div class="precos"><div class="cartao">R$ 319,00 <small>cartão</small></div><div class="pix">R$ 285,00 <small>Pix</small></div></div>
+    </div>
+<div class="card">
+      <div class="foto"><img src="imagens/beaune.jpg" alt="Beaune 2023"></div>
+      <div class="nome">Beaune 2023</div>
+      <div class="prod">Albert Bichot</div>
+      <div class="orig">França, Borgonha (Côte de Beaune)</div>
+      
+      <div class="precos"><div class="cartao">R$ 369,00 <small>cartão</small></div><div class="pix">R$ 330,00 <small>Pix</small></div></div>
+    </div></div>
   </div>
 
+  <div class="rodape"><span>comnéctar · vinhos com curadoria</span><span>3 / 4</span></div>
+</div>
+<div class="pagina">
+  <div class="cabecalho">
+    <div class="logo"><img src="../../dados/comnectar-transparente.png" alt="comnéctar"></div>
+    <div class="ref">Seleção para Luciano Folle</div>
+  </div>
+  
   <div class="secao">
     <div class="kicker">Espumantes</div>
-    <table>
-      <tr><th>Espumante</th><th class="n">Cartão</th><th class="n">Pix</th></tr>
-      <tr><td>Cave Geisse Nature<span class="orig">Brasil, Serra Gaúcha (Pinto Bandeira)</span></td><td class="n">R$ 209,00</td><td class="n pix">R$ 185,00</td></tr>
-      <tr><td>Cave Geisse Rosé Brut<span class="orig">Brasil, Serra Gaúcha (Pinto Bandeira)</span></td><td class="n">R$ 229,00</td><td class="n pix">R$ 205,00</td></tr>
-      <tr><td>Cave Geisse Blanc de Blanc<span class="orig">Brasil, Serra Gaúcha (Pinto Bandeira)</span></td><td class="n">R$ 239,00</td><td class="n pix">R$ 215,00</td></tr>
-      <tr><td>Cave Geisse Extra Brut Rosé<span class="orig">Brasil, Serra Gaúcha (Pinto Bandeira)</span></td><td class="n">R$ 269,00</td><td class="n pix">R$ 240,00</td></tr>
-      <tr><td>Calcarius Arinto Bolhas 2023<span class="orig">Portugal, Lisboa (Bucelas)</span></td><td class="n">R$ 229,00</td><td class="n pix">R$ 205,00</td></tr>
-      <tr><td>Valduga 130 Blanc de Noir<span class="orig">Brasil, Serra Gaúcha (Vale dos Vinhedos)</span></td><td class="n">R$ 239,00</td><td class="n pix">R$ 215,00</td></tr>
-      <tr><td>Vivanco Cuvée Inédita Extra Brut<span class="orig">Espanha, Rioja Alta</span></td><td class="n">R$ 299,00</td><td class="n pix">R$ 265,00</td></tr>
-    </table>
+    <div class="grade"><div class="card">
+      <div class="foto"><img src="imagens/cg-nature.jpg" alt="Nature"></div>
+      <div class="nome">Nature</div>
+      <div class="prod">Cave Geisse</div>
+      <div class="orig">Brasil, Serra Gaúcha (Pinto Bandeira)</div>
+      
+      <div class="precos"><div class="cartao">R$ 209,00 <small>cartão</small></div><div class="pix">R$ 185,00 <small>Pix</small></div></div>
+    </div>
+<div class="card">
+      <div class="foto"><img src="imagens/cg-rose-brut.jpg" alt="Rosé Brut"></div>
+      <div class="nome">Rosé Brut</div>
+      <div class="prod">Cave Geisse</div>
+      <div class="orig">Brasil, Serra Gaúcha (Pinto Bandeira)</div>
+      
+      <div class="precos"><div class="cartao">R$ 229,00 <small>cartão</small></div><div class="pix">R$ 205,00 <small>Pix</small></div></div>
+    </div>
+<div class="card">
+      <div class="foto"><img src="imagens/cg-bdb.jpg" alt="Blanc de Blanc"></div>
+      <div class="nome">Blanc de Blanc</div>
+      <div class="prod">Cave Geisse</div>
+      <div class="orig">Brasil, Serra Gaúcha (Pinto Bandeira)</div>
+      
+      <div class="precos"><div class="cartao">R$ 239,00 <small>cartão</small></div><div class="pix">R$ 215,00 <small>Pix</small></div></div>
+    </div>
+<div class="card">
+      <div class="foto"><img src="imagens/cg-extra-brut-rose.jpg" alt="Extra Brut Rosé"></div>
+      <div class="nome">Extra Brut Rosé</div>
+      <div class="prod">Cave Geisse</div>
+      <div class="orig">Brasil, Serra Gaúcha (Pinto Bandeira)</div>
+      
+      <div class="precos"><div class="cartao">R$ 269,00 <small>cartão</small></div><div class="pix">R$ 240,00 <small>Pix</small></div></div>
+    </div>
+<div class="card">
+      <div class="foto"><img src="imagens/calcarius.jpg" alt="Arinto Bolhas 2023"></div>
+      <div class="nome">Arinto Bolhas 2023</div>
+      <div class="prod">Calcarius</div>
+      <div class="orig">Portugal, Lisboa (Bucelas)</div>
+      
+      <div class="precos"><div class="cartao">R$ 229,00 <small>cartão</small></div><div class="pix">R$ 205,00 <small>Pix</small></div></div>
+    </div>
+<div class="card">
+      <div class="foto"><img src="imagens/valduga.jpg" alt="130 Brut Blanc de Noir"></div>
+      <div class="nome">130 Brut Blanc de Noir</div>
+      <div class="prod">Casa Valduga</div>
+      <div class="orig">Brasil, Serra Gaúcha (Vale dos Vinhedos)</div>
+      
+      <div class="precos"><div class="cartao">R$ 239,00 <small>cartão</small></div><div class="pix">R$ 215,00 <small>Pix</small></div></div>
+    </div>
+<div class="card">
+      <div class="foto"><img src="imagens/vivanco.jpg" alt="Cuvée Inédita Extra Brut"></div>
+      <div class="nome">Cuvée Inédita Extra Brut</div>
+      <div class="prod">Vivanco</div>
+      <div class="orig">Espanha, Rioja Alta</div>
+      
+      <div class="precos"><div class="cartao">R$ 299,00 <small>cartão</small></div><div class="pix">R$ 265,00 <small>Pix</small></div></div>
+    </div></div>
   </div>
 
-  <div class="secao">
-    <div class="kicker">Champanhe</div>
-    <table>
-      <tr><th>Champanhe</th><th class="n">Cartão</th><th class="n">Pix</th></tr>
-      <tr><td>Taittinger Réserve Brut<span class="tag">Promoção</span><span class="orig">França, Champagne</span></td><td class="n"><s>R$ 699,00</s>R$ 599,00</td><td class="n pix">R$ 535,00</td></tr>
-    </table>
-  </div>
-
-  <div class="rodape"><span>Preços por garrafa. Pix com 10% de desconto. Frete grátis acima de R$ 1.000,00.<br>Valores válidos em dezembro de 2026, sujeitos à disponibilidade de estoque.</span><span>2 / 2</span></div>
+  <div class="rodape"><span>Preços por garrafa. Pix com 10% de desconto. Frete grátis acima de R$ 1.000,00.<br>Valores válidos em dezembro de 2026, sujeitos à disponibilidade de estoque.</span><span>4 / 4</span></div>
 </div>
-
 </body>
 </html>
